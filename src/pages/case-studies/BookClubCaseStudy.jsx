@@ -66,6 +66,14 @@ To support this, I introduced AI-assisted tools designed to facilitate balanced 
           />
         </div>
 
+        <div className="mt-8">
+          <img
+            src="/media/web/rndtbl/rnd-tbl-grp.png"
+            alt="Screenshot of the RoundTbl inspo"
+            className="w-full h-auto rounded-xl shadow-md"
+          />
+        </div>
+
         </div>
       </section>
 
@@ -82,6 +90,7 @@ To support this, I introduced AI-assisted tools designed to facilitate balanced 
         <p className="mt-4 max-w-3xl text-base leading-8 text-gray-700">
           user research, findings, and design reasoning.
         </p>
+    
 
         {/* stats section */}
         <div className="mt-12 grid grid-cols-1 gap-10 sm:grid-cols-3">
