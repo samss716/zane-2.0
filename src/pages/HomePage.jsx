@@ -184,16 +184,33 @@ export default function HomePage() {
 
             {/* RIGHT: Title */}
             <div
-              className="w-full text-center md:w-[40%] md:text-left"
+              className="relative isolate w-full text-center md:w-[40%] md:text-left"
               data-scroll-reveal
               style={{ "--reveal-delay": "100ms" }}
             >
+              {/* gradient */}
+            <div    
+              className="
+              pointer-events-none absolute
+              -inset-16
+              z-0
+              rounded-full
+              "
+              style={{
+                background: "radial-gradient(ellipse at center, rgba(255, 180, 190, 0.35), rgba(190, 170,255, 0.15) 85%, transparent 55%)",
+                filter: "blur(30px)",
+              }}
+              aria-hidden="true"
+            />
+            <div className="relative z-10">
               <h1 className="font-bricolage text-5xl leading-[0.95] text-black md:text-6xl">
                 <LetterDrop text="Portfolio" delayStep={0.12} />
               </h1>
+
               <p className="mt-3 text-lg text-gray-700 opacity-90">
                 New Media Artist & Developer
               </p>
+              </div>
             </div>
           </div>
         </div>
