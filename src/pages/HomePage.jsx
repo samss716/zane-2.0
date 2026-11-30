@@ -145,9 +145,9 @@ export default function HomePage() {
       {/* HERO */}
       <section
         id="hero"
-        className="scroll-mt-20 relative flex min-h-[45vh] items-center justify-center overflow-hidden"
+        className="scroll-mt-20 relative flex min-h-[45vh] items-center justify-center overflow-visible md:overflow-hidden"
       >
-        <div className="mx-auto w-full max-w-6xl px-6 sm:px-8 lg:px-12">
+        <div className="relative z-20 mx-auto w-full max-w-6xl px-6 sm:px-8 lg:px-12">
           {/*adjusting gap for better spacing between ani and txt */}
           <div className="flex flex-col items-center justify-center gap-25 md:flex-row md:items-center md:justify-between">
             {/* LEFT: 3D model */}
@@ -192,12 +192,12 @@ export default function HomePage() {
             <div    
               className="
               pointer-events-none absolute
-              -inset-16
+              -inset-5
               z-0
               rounded-full
               "
               style={{
-                background: "radial-gradient(ellipse at center, rgba(255, 180, 190, 0.35), rgba(190, 170,255, 0.15) 85%, transparent 55%)",
+                background: "radial-gradient(ellipse at center, rgba(255, 180, 190, 0.35), rgba(190, 170,255, 0.15) 60%, transparent 80%)",
                 filter: "blur(30px)",
               }}
               aria-hidden="true"
@@ -207,13 +207,27 @@ export default function HomePage() {
                 <LetterDrop text="Portfolio" delayStep={0.12} />
               </h1>
 
-              <p className="mt-3 text-lg text-gray-700 opacity-90">
+              <p className="mt-3 mb-3 text-lg text-gray-700 opacity-90">
                 New Media Artist & Developer
               </p>
               </div>
             </div>
           </div>
         </div>
+        {/* Mobile bottom fade */}
+        <div
+          className="
+            pointer-events-none absolute
+            inset-x-0 bottom-0
+            z-10 h-64
+            md:hidden
+          "
+
+          style={{
+            background:
+              "linear-gradient(to bottom, transparent 0%, rgba(245,245,245,0.35) 35%, #f5f5f5 100%"
+          }}
+        />
       </section>
 
       {/* Marquee / Intro */}
