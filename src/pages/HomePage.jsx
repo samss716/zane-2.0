@@ -198,7 +198,7 @@ export default function HomePage() {
               rounded-full
               "
               style={{
-                background: "radial-gradient(ellipse at center, rgba(255,122,122,0.5),rgba(255,122,122,0.22),rgba(255,122,122,0.22) 60%, transparent 80%)",
+                background: "radial-gradient(ellipse at center, rgba(255,122,122,0.5),rgba(255,122,122,0.22),rgba(255,122,122,0.22) 20%, transparent 80%)",
                 filter: "blur(30px)",
               }}
               aria-hidden="true"
