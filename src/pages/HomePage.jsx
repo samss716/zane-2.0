@@ -5,6 +5,7 @@ import Marquee from "../components/Marquee.jsx";
 import PortfolioPanels from "../components/PortfolioPanels.jsx";
 import Contact from "../components/Contact.jsx";
 import VideoLoop from "../components/VideoLoop.jsx";
+import WalkingCharacter from "../components/WalkingCharacter.jsx";
 
 const ModelCanvas = lazy(() => import("../components/GlbCanvas.jsx"));
 
@@ -197,12 +198,13 @@ export default function HomePage() {
               rounded-full
               "
               style={{
-                background: "radial-gradient(ellipse at center, rgba(255, 180, 190, 0.35), rgba(190, 170,255, 0.15) 60%, transparent 80%)",
+                background: "radial-gradient(ellipse at center, rgba(255,122,122,0.5),rgba(255,122,122,0.22),rgba(255,122,122,0.22) 60%, transparent 80%)",
                 filter: "blur(30px)",
               }}
               aria-hidden="true"
             />
             <div className="relative z-10">
+              <WalkingCharacter />
               <h1 className="font-bricolage text-5xl leading-[0.95] text-black md:text-6xl">
                 <LetterDrop text="Portfolio" delayStep={0.12} />
               </h1>
