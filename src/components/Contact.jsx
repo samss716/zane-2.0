@@ -12,24 +12,22 @@ export default function ContactSection() {
   return (
     <section
       id="contact"
-      className="relative isolate overflow-hidden bg-[#f5f5f5] py-16 lg:py-20"
+      className="relative isolate overflow-hidden py-16 lg:py-20"
     >
-      {/* BG: marquee sits underneath via -z-10 */}
-      <div className="pointer-events-none absolute inset-0 -z-10">
+      {/* BG: marquee sits underneath via -z-10, masked at center to reveal site background */}
+      <div
+        className="pointer-events-none absolute inset-0 -z-10"
+        style={{
+          maskImage:
+            "radial-gradient(circle at center, transparent 0%, transparent 42%, black 65%)",
+          WebkitMaskImage:
+            "radial-gradient(circle at center, transparent 0%, transparent 42%, black 65%)",
+        }}
+      >
         <Marquee
           text="connect with me"
           className="h-full w-full opacity-20 tracking-[.2em]"
           aria-hidden
-        />
-        {/* Soft center fade; marquee peeks mostly at the sides */}
-        <div
-          className="absolute inset-0"
-          // radial fade from solid bg in the center to transparent at edges
-          // tweak 42%/65% stops to expand/contract the clear center
-          style={{
-            background:
-              "radial-gradient(circle at center, #f5f5f5 0%, #f5f5f5 42%, transparent 65%)",
-          }}
         />
       </div>
 

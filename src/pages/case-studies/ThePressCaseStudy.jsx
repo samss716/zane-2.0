@@ -4,7 +4,7 @@ import CaseStudyOverview from "../../components/CaseStudyOverview";
 
 export default function ThePressCaseStudy() {
   return (
-    <main className="min-h-screen bg-white pt-20">
+    <main className="min-h-screen pt-20">
       <CaseStudyHero
         eyebrow="Case Study"
         title="The Press"

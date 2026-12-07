@@ -142,7 +142,7 @@ export default function HomePage() {
 
   return (
     // pt-20 offsets fixed Navbar
-    <main ref={mainRef} className="relative min-h-screen bg-[#f5f5f5] pt-20">
+    <main ref={mainRef} className="relative min-h-screen pt-20">
       {/* HERO */}
       <section
         id="hero"
@@ -216,33 +216,30 @@ export default function HomePage() {
             </div>
           </div>
         </div>
-        {/* Mobile bottom fade */}
-        <div
-          className="
-            pointer-events-none absolute
-            inset-x-0 bottom-0
-            z-10 h-64
-            md:hidden
-          "
-
-          style={{
-            background:
-              "linear-gradient(to bottom, transparent 0%, rgba(245,245,245,0.35) 35%, #f5f5f5 100%"
-          }}
-        />
       </section>
 
       {/* Marquee / Intro */}
       <section className="py-10" data-scroll-reveal>
         <div className="mx-auto w-full max-w-6xl px-0 sm:px-0 lg:px-0">
-        <Marquee className="bg-[#f5f5f5] py-6" />
+        <Marquee className="py-6" />
         </div>
       </section>
+
+    
+
+      {/* Portfolio */}
+    <section
+      id="portfolio"
+      className="scroll-mt-20 py-10"
+      data-scroll-reveal
+    >
+      <PortfolioPanels />
+    </section>
 
     {/* About */}
     <section
       id="about"
-      className="relative isolate scroll-mt-20 bg-[#f5f5f5]"
+      className="relative isolate scroll-mt-20"
       onPointerMove={handleGradientPointerMove}
     >
       {/* Background gradient */}
@@ -387,15 +384,6 @@ export default function HomePage() {
     </div>
   </div>
 </section>
-
-      {/* Portfolio */}
-    <section
-      id="portfolio"
-      className="scroll-mt-20 bg-[#f5f5f5] py-10"
-      data-scroll-reveal
-    >
-      <PortfolioPanels />
-    </section>
 
       {/* Contact */}
       <div data-scroll-reveal>

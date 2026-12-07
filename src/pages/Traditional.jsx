@@ -5,7 +5,7 @@ export default function Traditional() {
   const navigate = useNavigate();
 
   return (
-    <main className="relative min-h-screen bg-white pt-20">
+    <main className="relative min-h-screen pt-20">
 
       {/* Content row: left nav + right horizontal scroller (child routes render here) */}
       <section className="mx-auto w-full max-w-7xl px-6 sm:px-8 lg:px-12 py-10">

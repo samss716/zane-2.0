@@ -5,7 +5,7 @@ import Counter from "../../components/Counter";
 
 export default function BookClubCaseStudy() {
   return (
-    <main className="min-h-screen bg-white pt-20">
+    <main className="min-h-screen pt-20">
   <CaseStudyHero
     eyebrow="Case Study"
     title="RoundTbl"

@@ -20,7 +20,7 @@ export default function WebDesign() {
   }, []);
 
   return (
-    <main className="relative min-h-screen bg-white pt-20">
+    <main className="relative min-h-screen pt-20">
       {/* Hero */}
 <section className="relative isolate flex h-[30vh] items-center justify-center overflow-hidden bg-[#f5f5f5]">
   {/* Background image (on top of the bg color, behind text) */}

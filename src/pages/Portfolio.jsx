@@ -2,11 +2,11 @@ import { NavLink, Outlet } from "react-router-dom";
 
 export default function Portfolio() {
   return (
-    <main className="relative min-h-screen bg-white pt-20">
+    <main className="relative min-h-screen pt-20">
       {/* Hero placeholder */}
       <section
         id="portfolio-hero"
-        className="relative flex h-[35vh] items-center justify-center bg-[#f5f5f5]"
+        className="relative flex h-[35vh] items-center justify-center"
       >
         <div className="mx-auto w-full max-w-6xl px-6 sm:px-8 lg:px-12">
            <div className="relative overflow-hidden rounded-2xl shadow-sm ring-1 ring-black/5 mb-4">
@@ -19,7 +19,7 @@ export default function Portfolio() {
               playsInline
               preload="metadata"
             />
-            <div className="pointer-events-none absolute inset-x-0 bottom-0 h-8 bg-gradient-to-b from-transparent to-white" />
+            <div className="pointer-events-none absolute inset-x-0 bottom-0 h-8 bg-gradient-to-b from-transparent to-black/10" />
           </div>
         </div>
       </section>
