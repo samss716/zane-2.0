@@ -17,8 +17,22 @@ export default function PortfolioPanels() {
       {/* Grid */}
       <div className="grid gap-10 sm:grid-cols-2 lg:grid-cols-2">
         <Card
-          imageSrc="/media/3dmodels/pendulum.png"
+          imageSrc="/media/3dmodels/coach-bag.png"
           title="3D Works & Animations"
+          imageScaleClass="scale-[1.3]"
+          imageAspectClass="aspect-[945/1021] h-full mx-auto"
+          imageMaskStyle={{
+            maskImage:
+              "linear-gradient(to right, transparent 0%, black 14%, black 86%, transparent 100%)",
+            WebkitMaskImage:
+              "linear-gradient(to right, transparent 0%, black 14%, black 86%, transparent 100%)",
+          }}
+          cardBackdropStyle={{
+            background: [
+              "linear-gradient(90deg, rgba(255,255,255,0.06) 0%, rgba(255,255,255,0) 45%, rgba(0,0,0,0.025) 100%)",
+              "linear-gradient(180deg, #d7d9db 0%, #dddfe1 38%, #e2e3e5 56%, #eaeaea 69%, #e6e6e6 100%)",
+            ].join(", "),
+          }}
           onClick={() => navigate("/portfolio/3d-models")}
         /> 
         <Card
@@ -43,17 +57,35 @@ export default function PortfolioPanels() {
   );
 }
 
-function Card({ title, imageSrc, onClick }) {
+function Card({
+  title,
+  imageSrc,
+  onClick,
+  imageAspectClass = "inset-0 w-full h-full",
+  imageScaleClass = "",
+  imageMaskStyle,
+  cardBackdropStyle,
+}) {
   return (
     <button
       onClick={onClick}
       className="port-card group relative w-full h-64 rounded-2xl overflow-hidden"
     >
-      <img
-        src={imageSrc}
-        alt={title}
-        className="absolute inset-0 w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
-      />
+      <div className="absolute inset-0 transition-transform duration-500 group-hover:scale-105">
+        {cardBackdropStyle && (
+          <div className="absolute inset-0" style={cardBackdropStyle} aria-hidden="true" />
+        )}
+        <div
+          className={`relative overflow-hidden ${imageAspectClass} ${imageScaleClass}`}
+          style={imageMaskStyle}
+        >
+          <img
+            src={imageSrc}
+            alt={title}
+            className="h-full w-full object-cover"
+          />
+        </div>
+      </div>
 
       {/* Overlay */}
       <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/20 to-transparent" />
