@@ -7,9 +7,9 @@ export default function Navbar() {
   const navigate = useNavigate();
 
   const items = [
-    { label: "About Me", target: "about" },
     { label: "Portfolio", target: "portfolio" },
-    { label: "Contact", target: "contact" },
+    { label: "About Me", target: "about" },
+   /* { label: "Contact", target: "contact" }, */
   ];
 
   const scrollToId = (id) => {
