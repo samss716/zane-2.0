@@ -1,7 +1,7 @@
-import CaseStudyHero from "../../components/CaseStudyHero";
-import CaseStudySectionNav from "../../components/CaseStudySectionNav";
-import CaseStudyOverview from "../../components/CaseStudyOverview";
-import Counter from "../../components/Counter";
+import CaseStudyHero from "../../components/CaseStudyHero.jsx";
+import CaseStudySectionNav from "../../components/CaseStudySectionNav.jsx";
+import CaseStudyOverview from "../../components/CaseStudyOverview.jsx";
+import Counter from "../../components/Counter.jsx";
 
 export default function BookClubCaseStudy() {
   return (

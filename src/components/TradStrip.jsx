@@ -2,7 +2,7 @@
 import { useParams } from "react-router-dom";
 import { useEffect, useState, useRef } from "react";
 
-export default function CollectionStrip() {
+export default function TradStrip() {
   const { collection } = useParams();
   const [items, setItems] = useState([]);
   const [lightbox, setLightbox] = useState({ open: false, index: 0 });

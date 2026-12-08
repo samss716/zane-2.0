@@ -29,7 +29,7 @@ export default function ProjectGrid({ dataUrl = "/data/projects.json", collectio
           {
             id: "p1",
             title: "mini-robos",
-            src: "/media/3dmodels/mini-robos.mp4",
+            src: "/media/3dmodels/robots_slowed.mp4",
             description: "Blender model of conveyor belt with modeled robots.",
             medium: "3D (video export)",
             year: "2024",

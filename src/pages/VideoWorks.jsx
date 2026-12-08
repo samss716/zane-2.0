@@ -1,5 +1,5 @@
 import ProjectGrid from "../components/ProjectGrid.jsx";
-export default function VideoWorksPage() {
+export default function VideoWorks() {
   return (
     <main>
       <ProjectGrid dataUrl="/data/projects.json" collection="video" />

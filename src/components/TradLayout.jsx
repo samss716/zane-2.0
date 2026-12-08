@@ -1,6 +1,6 @@
 import { NavLink, Outlet } from "react-router-dom";
 
-export default function TraditionalLayout() {
+export default function TradLayout() {
   return (
     <main className="relative min-h-screen pt-20">
       {/* Hero */}

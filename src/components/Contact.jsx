@@ -1,14 +1,7 @@
-// src/components/ContactSection.jsx
-import Marquee from "./Marquee";
+// src/components/Contact.jsx
+import Marquee from "./Marquee.jsx";
 
-export default function ContactSection() {
-  const instagramUrl =
-    "https://www.instagram.com/samdigikive?igsh=YjJhbHZ5czc5b2Fy&utm_source=qr";
-
-  const qrImg = `https://api.qrserver.com/v1/create-qr-code/?size=512x512&format=png&data=${encodeURIComponent(
-    instagramUrl
-  )}`;
-
+export default function Contact({ videoSrc = "/media/sams.mp4" }) {
   return (
     <section
       id="contact"
@@ -34,74 +27,23 @@ export default function ContactSection() {
       {/* FOREGROUND */}
       <div className="relative z-10 mx-auto w-full max-w-6xl px-6 sm:px-8 lg:px-12">
         <h2 className="mb-8 text-center font-bricolage text-3xl md:text-4xl tracking-tight">
-          Social
+          
         </h2>
 
-        {/* Video + QR layout */}
-<div className="grid items-center gap-8 md:grid-cols-[1fr_minmax(320px,2fr)_1fr]">
-  {/* Left QR — hidden on mobile, aligned toward the video on desktop */}
-  <a
-    href={instagramUrl}
-    target="_blank"
-    rel="noopener noreferrer"
-    className="hidden md:inline-flex w-fit items-center justify-center md:justify-self-end rounded-3xl border border-black/10 bg-white/40 backdrop-blur-md p-4 shadow-sm"
-    aria-label="Open Instagram"
-  >
-    <img
-      src={qrImg}
-      alt="Instagram QR code"
-      className="h-40 w-40 object-contain opacity-90"
-    />
-  </a>
-
-  {/* Center video */}
-  <div className="relative z-10 overflow-hidden rounded-2xl shadow-sm ring-1 ring-black/5">
-    <video
-      className="h-[240px] w-full object-cover md:h-[360px]"
-      src="/media/sams.mp4"
-      autoPlay
-      muted
-      loop
-      playsInline
-      preload="metadata"
-    />
-  </div>
-
-  {/* Right QR — desktop only (no hidden on inner div needed) */}
-  <a
-    href={instagramUrl}
-    target="_blank"
-    rel="noopener noreferrer"
-    className="hidden md:flex items-center justify-center"
-    aria-label="Open Instagram"
-  >
-    <div className="rounded-3xl border border-black/10 bg-white/40 backdrop-blur-md p-4 shadow-sm">
-      <img
-        src={qrImg}
-        alt="Instagram QR code"
-        className="h-40 w-40 object-contain opacity-90"
-      />
-    </div>
-  </a>
-</div>
-
-{/* Mobile-only single QR (centered) */}
-<div className="mt-8 flex justify-center md:hidden">
-  <a
-    href={instagramUrl}
-    target="_blank"
-    rel="noopener noreferrer"
-    className="inline-flex w-fit items-center justify-center rounded-3xl border border-black/10 bg-white/40 backdrop-blur-md p-4 shadow-sm"
-    aria-label="Open Instagram"
-  >
-    <img
-      src={qrImg}
-      alt="Instagram QR code"
-      className="h-40 w-40 object-contain opacity-90"
-    />
-  </a>
-</div>
-
+        {/* Centered video */}
+        <div className="mx-auto w-full max-w-2xl">
+          <div className="relative z-10 overflow-hidden rounded-2xl shadow-sm ring-1 ring-black/5">
+            <video
+              className="h-[240px] w-full object-cover md:h-[360px]"
+              src={videoSrc}
+              autoPlay
+              muted
+              loop
+              playsInline
+              preload="metadata"
+            />
+          </div>
+        </div>
       </div>
     </section>
   );

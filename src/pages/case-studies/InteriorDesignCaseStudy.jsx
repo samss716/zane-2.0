@@ -1,6 +1,6 @@
-import CaseStudyHero from "../../components/CaseStudyHero";
-import CaseStudySectionNav from "../../components/CaseStudySectionNav";
-import CaseStudyOverview from "../../components/CaseStudyOverview";
+import CaseStudyHero from "../../components/CaseStudyHero.jsx";
+import CaseStudySectionNav from "../../components/CaseStudySectionNav.jsx";
+import CaseStudyOverview from "../../components/CaseStudyOverview.jsx";
 
 export default function InteriorDesignCaseStudy() {
   return (

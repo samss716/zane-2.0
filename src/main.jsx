@@ -5,20 +5,20 @@ import "./index.css";
 import App from "./App.jsx";
 import HomePage from "./pages/HomePage.jsx";
 import Portfolio from "./pages/Portfolio.jsx";
-import TraditionalLayout from "./components/TradLayout.jsx";
-import CollectionStrip from "./components/TradStrip.jsx";
-import WebDesign from "./pages/WebDesigns.jsx";
+import TradLayout from "./components/TradLayout.jsx";
+import TradStrip from "./components/TradStrip.jsx";
+import WebDesigns from "./pages/WebDesigns.jsx";
 import BookClubCaseStudy from "./pages/case-studies/BookClubCaseStudy.jsx";
 import InteriorDesignCaseStudy from "./pages/case-studies/InteriorDesignCaseStudy.jsx";
 import ThePressCaseStudy from "./pages/case-studies/ThePressCaseStudy.jsx";
 import NewMediaCaseStudy from "./pages/case-studies/NewMediaCaseStudy.jsx";
 
-const ThreeDModelsPage = lazy(() => import("./pages/ThreeDModels.jsx"));
-const SimulationsPage = lazy(() => import("./pages/Simulations.jsx"));
-const VideoWorksPage = lazy(() => import("./pages/VideoWorks.jsx"));
-const EspressoPage = lazy(() => import("./pages/Espresso.jsx"));
-const FluidPage = lazy(() => import("./pages/Fluid.jsx"));
-const ArchivePage = lazy(() => import("./pages/Archive.jsx"));
+const ThreeDModels = lazy(() => import("./pages/ThreeDModels.jsx"));
+const Simulations = lazy(() => import("./pages/Simulations.jsx"));
+const VideoWorks = lazy(() => import("./pages/VideoWorks.jsx"));
+const Espresso = lazy(() => import("./pages/Espresso.jsx"));
+const Fluid = lazy(() => import("./pages/Fluid.jsx"));
+const Archive = lazy(() => import("./pages/Archive.jsx"));
 
 const router = createBrowserRouter([
   {
@@ -34,26 +34,26 @@ const router = createBrowserRouter([
         path: "/portfolio",
         element: <Portfolio />,
         children:[
-          { index: true,element: <ThreeDModelsPage /> }, //default tab
-          { path: "3d-models", element: <ThreeDModelsPage /> },
-          { path: "simulations", element: <SimulationsPage /> },
-          { path: "video-works", element: <VideoWorksPage /> },
-          { path: "espresso-collection", element: <EspressoPage /> },
-          { path: "fluid-sims", element: <FluidPage /> },
-          { path: "archive", element: <ArchivePage /> },
+          { index: true,element: <ThreeDModels /> }, //default tab
+          { path: "3d-models", element: <ThreeDModels /> },
+          { path: "simulations", element: <Simulations /> },
+          { path: "video-works", element: <VideoWorks /> },
+          { path: "espresso-collection", element: <Espresso /> },
+          { path: "fluid-sims", element: <Fluid /> },
+          { path: "archive", element: <Archive /> },
         ]
       },
 
       {
         path: "/traditional",
-        element: <TraditionalLayout />,
+        element: <TradLayout />,
         children: [
           { index: true, element: <Navigate to ="portraits" replace /> },
-          { path: ":collection", element: <CollectionStrip /> },
+          { path: ":collection", element: <TradStrip /> },
         ],
       },
 
-      { path: "/web-design", element: <WebDesign /> },
+      { path: "/web-design", element: <WebDesigns /> },
       { path: "/book-club-case-study", element: <BookClubCaseStudy /> },
       { path: "/interior-design-case-study", element: <InteriorDesignCaseStudy /> },
       { path: "/the-press-case-study", element: <ThePressCaseStudy /> },

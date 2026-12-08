@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from "react";
 
-export default function CountUp({ end, duration = 1200, suffix = "" }) {
+export default function Counter({ end, duration = 1200, suffix = "" }) {
   const [count, setCount] = useState(0);
   const ref = useRef(null);
   const started = useRef(false);

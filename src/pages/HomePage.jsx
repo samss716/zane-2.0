@@ -1,13 +1,13 @@
 import { useCallback, useEffect, useRef, lazy, Suspense } from "react";
-import LetterDrop from "../components/LetterAni.jsx";
-{/*import ModelCanvas from "../components/GlbCanvas.jsx"; */}
+import LetterAni from "../components/LetterAni.jsx";
+{/*import GlbCanvas from "../components/GlbCanvas.jsx"; */}
 import Marquee from "../components/Marquee.jsx";
 import PortfolioPanels from "../components/PortfolioPanels.jsx";
 import Contact from "../components/Contact.jsx";
 import VideoLoop from "../components/VideoLoop.jsx";
 import WalkingCharacter from "../components/WalkingCharacter.jsx";
 
-const ModelCanvas = lazy(() => import("../components/GlbCanvas.jsx"));
+const GlbCanvas = lazy(() => import("../components/GlbCanvas.jsx"));
 
 function positionGradientPair(section, angle) {
   const gradients = section.querySelectorAll("[data-scroll-gradient]");
@@ -206,7 +206,7 @@ export default function HomePage() {
             <div className="relative z-10">
               <WalkingCharacter />
               <h1 className="font-bricolage text-5xl leading-[0.95] text-black md:text-6xl">
-                <LetterDrop text="Portfolio" delayStep={0.12} />
+                <LetterAni text="Portfolio" delayStep={0.12} />
               </h1>
 
               <p className="mt-3 mb-3 text-lg text-gray-700 opacity-90">
@@ -272,7 +272,7 @@ export default function HomePage() {
               <span className="text-sm text-gray-400">Loading 3D model...</span>
             </div>
           }>
-            <ModelCanvas 
+            <GlbCanvas
               url="/lumiaabstract.glb"
               rotation={[0, 0.2, 0]}
               scale={1}
@@ -293,7 +293,7 @@ export default function HomePage() {
           I specialize in creating interactive digital experiences that blend art and technology.
          
           As a highly curious individual I am engrossed in furthering my artistic and computational practices. 
-          I am interested in fields related to 3D/VFX, animation, Simulaton design, human computer interactions, UI/UX design, 
+          I am interested in fields related to 3D/VFX, animation, Simulation design, human computer interactions, UI/UX design, 
           and AI/machine learning. I intend to create work that explores the merging of our physical world with the digital.
         </p>
       </div>
@@ -385,13 +385,9 @@ export default function HomePage() {
   </div>
 </section>
 
-      {/* Contact */}/*
+      {/* Contact */}
       <div data-scroll-reveal>
-        <Contact
-          videoSrc="/media/sams.mp4"
-          leftQR="/media/qr/instagram.png"
-          rightQR="/media/qr/instagram.png"
-        />
+        <Contact videoSrc="/media/sams.mp4" />
       </div>
 
     </main>

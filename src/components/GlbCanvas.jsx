@@ -19,7 +19,7 @@ function GLB({ url, rotation = [0, 0, 0], scale = 1 }) {
 
 useGLTF.preload("/lumiaabstract.glb");
 
-export default function ModelCanvas({
+export default function GlbCanvas({
   url = "/lumiaabstract.glb",  
   rotation = [0, 0.25, 0],
   scale = 1,
