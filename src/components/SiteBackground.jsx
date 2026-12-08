@@ -56,7 +56,7 @@ function buildHalftoneDots({
       const radius = maxRadius * Math.pow(norm, 1.35);
       if (radius < 0.55) continue;
 
-      const opacity = Math.min(0.62, 0.14 + Math.pow(norm, 1.15) * 0.5);
+      const opacity = Math.min(0.46, 0.1 + Math.pow(norm, 1.15) * 0.36);
       dots.push({
         cx: Number(x.toFixed(1)),
         cy: Number(y.toFixed(1)),
@@ -94,26 +94,26 @@ export default function SiteBackground() {
     return {
       topLeft: buildHalftoneDots({
         corner: "top-left",
-        reach: 345,
-        maxRadius: 4.5,
+        reach: 320,
+        maxRadius: 4.3,
         seed: 1.2,
       }),
       topRight: buildHalftoneDots({
         corner: "top-right",
-        reach: 325,
-        maxRadius: 4.1,
+        reach: 305,
+        maxRadius: 4.0,
         seed: 2.8,
       }),
       bottomLeft: buildHalftoneDots({
         corner: "bottom-left",
-        reach: 335,
-        maxRadius: 4.3,
+        reach: 315,
+        maxRadius: 4.1,
         seed: 4.1,
       }),
       bottomRight: buildHalftoneDots({
         corner: "bottom-right",
-        reach: 350,
-        maxRadius: 4.6,
+        reach: 325,
+        maxRadius: 4.4,
         seed: 5.6,
       }),
     };
@@ -124,22 +124,22 @@ export default function SiteBackground() {
       aria-hidden="true"
       className="pointer-events-none fixed inset-0 -z-10 overflow-hidden select-none"
       style={{
-        backgroundColor: "#fcf5fc",
+        backgroundColor: "#fffdf7",
         backgroundImage: [
-          // Luminous warm-white / blush center corridor for clean text contrast
-          "radial-gradient(ellipse 68% 58% at 50% 48%, rgba(255, 250, 253, 0.96) 0%, rgba(255, 246, 252, 0.72) 52%, rgba(255, 246, 252, 0) 84%)",
-          // Top-left lavender-violet into sakura pink glow
-          "radial-gradient(circle at 6% 4%, rgba(182, 132, 255, 0.68) 0%, rgba(255, 166, 226, 0.44) 32%, rgba(255, 198, 236, 0) 62%)",
-          // Upper-right periwinkle-lavender wash
-          "radial-gradient(circle at 96% 8%, rgba(168, 178, 255, 0.58) 0%, rgba(196, 214, 255, 0.34) 30%, rgba(214, 224, 255, 0) 58%)",
-          // Lower-left sky / periwinkle blue glow
-          "radial-gradient(circle at 4% 78%, rgba(162, 202, 255, 0.62) 0%, rgba(198, 216, 255, 0.36) 28%, rgba(212, 224, 255, 0) 56%)",
-          // Bottom-left corner lilac-pink accent
-          "radial-gradient(circle at 12% 98%, rgba(226, 152, 255, 0.56) 0%, rgba(255, 178, 232, 0.28) 28%, rgba(255, 194, 238, 0) 54%)",
-          // Bottom-right sakura pink into lavender-purple glow
-          "radial-gradient(circle at 95% 94%, rgba(188, 134, 255, 0.64) 0%, rgba(255, 156, 214, 0.48) 28%, rgba(255, 186, 226, 0) 60%)",
-          // Base diagonal soft wash
-          "linear-gradient(135deg, #e2c6ff 0%, #ffdcf0 24%, #fff8fc 50%, #f5e6ff 76%, #f8c6ec 100%)",
+          // Wide luminous cream / warm-white center so most of the canvas reads clean & airy
+          "radial-gradient(ellipse 80% 74% at 50% 48%, rgba(255, 253, 247, 0.96) 0%, rgba(255, 252, 245, 0.82) 58%, rgba(255, 252, 245, 0) 90%)",
+          // Subtle top-left lavender into soft sakura pink glow
+          "radial-gradient(circle at 4% 4%, rgba(190, 148, 255, 0.34) 0%, rgba(255, 182, 230, 0.22) 26%, rgba(255, 214, 240, 0) 50%)",
+          // Subtle upper-right periwinkle-lavender wash
+          "radial-gradient(circle at 96% 6%, rgba(176, 188, 255, 0.32) 0%, rgba(206, 222, 255, 0.2) 24%, rgba(224, 234, 255, 0) 48%)",
+          // Subtle lower-left sky / periwinkle blue glow
+          "radial-gradient(circle at 4% 80%, rgba(168, 206, 255, 0.34) 0%, rgba(206, 224, 255, 0.2) 24%, rgba(222, 234, 255, 0) 48%)",
+          // Subtle bottom-left corner lilac-pink accent
+          "radial-gradient(circle at 10% 98%, rgba(224, 166, 255, 0.24) 0%, rgba(255, 196, 238, 0.14) 22%, rgba(255, 214, 242, 0) 44%)",
+          // Subtle bottom-right sakura pink into lavender glow
+          "radial-gradient(circle at 96% 95%, rgba(196, 150, 255, 0.32) 0%, rgba(255, 178, 224, 0.24) 24%, rgba(255, 208, 236, 0) 48%)",
+          // Cream-forward base diagonal wash
+          "linear-gradient(135deg, #f3e8ff 0%, #fff3f8 18%, #fffdf7 46%, #fffcf5 78%, #fcebf6 100%)",
         ].join(", "),
       }}
     >
@@ -151,31 +151,31 @@ export default function SiteBackground() {
       >
         <defs>
           <filter id={softBlurId} x="-15%" y="-15%" width="130%" height="130%">
-            <feGaussianBlur stdDeviation="18" />
+            <feGaussianBlur stdDeviation="20" />
           </filter>
 
           <linearGradient id={`${uid}-pink-slash`} x1="0%" y1="100%" x2="100%" y2="0%">
-            <stop offset="0%" stopColor="#ff9bd9" stopOpacity="0.62" />
-            <stop offset="55%" stopColor="#ffc2ea" stopOpacity="0.46" />
-            <stop offset="100%" stopColor="#fff0f9" stopOpacity="0.1" />
+            <stop offset="0%" stopColor="#ffaddf" stopOpacity="0.34" />
+            <stop offset="55%" stopColor="#ffd4ef" stopOpacity="0.22" />
+            <stop offset="100%" stopColor="#fffdf7" stopOpacity="0" />
           </linearGradient>
 
           <linearGradient id={`${uid}-lilac-slash`} x1="0%" y1="100%" x2="100%" y2="0%">
-            <stop offset="0%" stopColor="#b993ff" stopOpacity="0.54" />
-            <stop offset="50%" stopColor="#dcb8ff" stopOpacity="0.34" />
-            <stop offset="100%" stopColor="#e8e8ff" stopOpacity="0.14" />
+            <stop offset="0%" stopColor="#c4a3ff" stopOpacity="0.3" />
+            <stop offset="50%" stopColor="#e3ccff" stopOpacity="0.18" />
+            <stop offset="100%" stopColor="#fffdf7" stopOpacity="0" />
           </linearGradient>
 
           <linearGradient id={`${uid}-sky-slash`} x1="0%" y1="100%" x2="100%" y2="0%">
-            <stop offset="0%" stopColor="#a8cbff" stopOpacity="0.5" />
-            <stop offset="55%" stopColor="#c7dcff" stopOpacity="0.32" />
-            <stop offset="100%" stopColor="#edf3ff" stopOpacity="0.06" />
+            <stop offset="0%" stopColor="#b0d0ff" stopOpacity="0.3" />
+            <stop offset="55%" stopColor="#d4e4ff" stopOpacity="0.18" />
+            <stop offset="100%" stopColor="#fffdf7" stopOpacity="0" />
           </linearGradient>
 
           <linearGradient id={`${uid}-lower-pink`} x1="15%" y1="100%" x2="85%" y2="0%">
-            <stop offset="0%" stopColor="#ffa2dc" stopOpacity="0.58" />
-            <stop offset="60%" stopColor="#ffc5e8" stopOpacity="0.38" />
-            <stop offset="100%" stopColor="#fff6fb" stopOpacity="0" />
+            <stop offset="0%" stopColor="#ffb3e2" stopOpacity="0.32" />
+            <stop offset="60%" stopColor="#ffd8f0" stopOpacity="0.18" />
+            <stop offset="100%" stopColor="#fffdf7" stopOpacity="0" />
           </linearGradient>
         </defs>
 
@@ -199,53 +199,53 @@ export default function SiteBackground() {
         <path
           d="M -60 355 L 430 65 L 590 -40 L 760 -40 L 340 225 L 155 320 L 210 270 L -60 415 Z"
           fill={`url(#${uid}-pink-slash)`}
-          opacity="0.78"
+          opacity="0.48"
         />
         <path
           d="M -40 210 L 320 -30 L 420 -30 L 95 170 L 155 125 L -40 250 Z"
-          fill="#c498ff"
-          opacity="0.32"
+          fill="#cbb0ff"
+          opacity="0.18"
         />
 
         {/* Upper-right tapered periwinkle/lavender streaks */}
         <path
           d="M 1020 220 L 1460 -40 L 1640 -40 L 1180 230 L 1280 155 L 1055 280 Z"
           fill={`url(#${uid}-lilac-slash)`}
-          opacity="0.72"
+          opacity="0.46"
         />
         <path
           d="M 940 310 L 1380 40 L 1420 20 L 1045 265 Z"
-          fill="#b8c4ff"
-          opacity="0.34"
+          fill="#bcc8ff"
+          opacity="0.22"
         />
 
         {/* Lower-left sweeping lavender/blue streaks */}
         <path
           d="M -40 1020 L 480 680 L 660 560 L 440 735 L 540 655 L 120 1020 Z"
           fill={`url(#${uid}-lilac-slash)`}
-          opacity="0.65"
+          opacity="0.42"
         />
         <path
           d="M -40 940 L 240 760 L 265 752 L 15 940 Z"
           fill="#ffffff"
-          opacity="0.42"
+          opacity="0.36"
         />
 
         {/* Lower-right pink & violet brush ribbons */}
         <path
           d="M 860 1040 L 1640 530 L 1640 740 L 1160 1040 Z"
           fill={`url(#${uid}-lower-pink)`}
-          opacity="0.72"
+          opacity="0.46"
         />
         <path
           d="M 730 1040 L 1165 760 L 1190 755 L 820 1040 Z"
-          fill="#c59bff"
-          opacity="0.48"
+          fill="#cbb0ff"
+          opacity="0.26"
         />
         <path
           d="M 1340 725 C 1395 690, 1445 660, 1460 668 C 1472 675, 1425 710, 1365 745 C 1335 762, 1315 742, 1340 725 Z"
-          fill="#ff9ad8"
-          opacity="0.52"
+          fill="#ffaddf"
+          opacity="0.32"
         />
       </svg>
 
@@ -255,7 +255,7 @@ export default function SiteBackground() {
         className="absolute left-0 top-0 h-[44vmin] w-[44vmin] min-h-[220px] min-w-[220px] max-h-[480px] max-w-[480px]"
         viewBox="0 0 500 500"
       >
-        <g fill="#9e6ff4">
+        <g fill="#9f78eb">
           {halftones.topLeft.map((d, i) => (
             <circle key={i} cx={d.cx} cy={d.cy} r={d.r} fillOpacity={d.opacity} />
           ))}
@@ -267,12 +267,12 @@ export default function SiteBackground() {
         className="absolute right-0 top-0 h-[44vmin] w-[44vmin] min-h-[220px] min-w-[220px] max-h-[480px] max-w-[480px]"
         viewBox="0 0 500 500"
       >
-        <g fill="#8c9ef5">
+        <g fill="#8da2f0">
           {halftones.topRight.map((d, i) => (
-            <circle key={i} cx={d.cx} cy={d.cy} r={d.r} fillOpacity={d.opacity * 0.88} />
+            <circle key={i} cx={d.cx} cy={d.cy} r={d.r} fillOpacity={d.opacity * 0.9} />
           ))}
         </g>
-        <FourPointStar cx={428} cy={138} outer={24} inner={4.5} fill="#817ee8" opacity={0.65} />
+        <FourPointStar cx={428} cy={138} outer={24} inner={4.5} fill="#8b88e8" opacity={0.5} />
       </svg>
 
       {/* Bottom-Left Corner */}
@@ -280,12 +280,12 @@ export default function SiteBackground() {
         className="absolute bottom-0 left-0 h-[44vmin] w-[44vmin] min-h-[220px] min-w-[220px] max-h-[480px] max-w-[480px]"
         viewBox="0 0 500 500"
       >
-        <g fill="#7fa8f5">
+        <g fill="#86acf2">
           {halftones.bottomLeft.map((d, i) => (
             <circle key={i} cx={d.cx} cy={d.cy} r={d.r} fillOpacity={d.opacity * 0.92} />
           ))}
         </g>
-        <FourPointStar cx={112} cy={412} outer={36} inner={6.5} fill="#ffffff" opacity={0.62} />
+        <FourPointStar cx={112} cy={412} outer={36} inner={6.5} fill="#cbb8f5" opacity={0.48} />
       </svg>
 
       {/* Bottom-Right Corner */}
@@ -293,12 +293,12 @@ export default function SiteBackground() {
         className="absolute bottom-0 right-0 h-[44vmin] w-[44vmin] min-h-[220px] min-w-[220px] max-h-[480px] max-w-[480px]"
         viewBox="0 0 500 500"
       >
-        <g fill="#ba6af0">
+        <g fill="#b57ae6">
           {halftones.bottomRight.map((d, i) => (
             <circle key={i} cx={d.cx} cy={d.cy} r={d.r} fillOpacity={d.opacity} />
           ))}
         </g>
-        <FourPointStar cx={352} cy={446} outer={24} inner={4.5} fill="#9c6ae8" opacity={0.72} />
+        <FourPointStar cx={352} cy={446} outer={24} inner={4.5} fill="#a37ae8" opacity={0.52} />
       </svg>
 
       {/* Subtle fine matte print grain */}
