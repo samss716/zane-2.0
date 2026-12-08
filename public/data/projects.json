@@ -46,6 +46,15 @@
   },
   {
     "id": "p6",
+    "title": "Coach Bag",
+    "src": "/media/3dmodels/coach-bag.png",
+    "description": "Low poly coach bag model. Rendered with Eevee.",
+    "medium": "3D (image)",
+    "year": "2026",
+    "collection": "3d"
+  },
+  {
+    "id": "p7",
     "title": "tree",
     "src": "/media/3dmodels/tree.png",
     "description": "Rendered with Eevee.",
@@ -54,7 +63,7 @@
     "collection": "3d"
   },
   {
-    "id": "p7",
+    "id": "p8",
     "title": "portafilter",
     "src": "/media/3dmodels/portafilter.png", 
     "description": "Rendered with Eevee; contributing piece to the espresso collection.",
