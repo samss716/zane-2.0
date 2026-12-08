@@ -385,7 +385,7 @@ export default function HomePage() {
   </div>
 </section>
 
-      {/* Contact */}
+      {/* Contact */}/*
       <div data-scroll-reveal>
         <Contact
           videoSrc="/media/sams.mp4"
