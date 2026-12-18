@@ -88,7 +88,6 @@ function FourPointStar({ cx, cy, outer = 28, inner = 5.5, fill, opacity = 0.75 }
 export default function SiteBackground() {
   const uid = useId().replace(/:/g, "");
   const grainId = `site-bg-grain-${uid}`;
-  const softBlurId = `site-bg-soft-${uid}`;
 
   const halftones = useMemo(() => {
     return {
@@ -123,132 +122,8 @@ export default function SiteBackground() {
     <div
       aria-hidden="true"
       className="pointer-events-none fixed inset-0 -z-10 overflow-hidden select-none"
-      style={{
-        backgroundColor: "#fffdf7",
-        backgroundImage: [
-          // Wide luminous cream / warm-white center so most of the canvas reads clean & airy
-          "radial-gradient(ellipse 80% 74% at 50% 48%, rgba(255, 253, 247, 0.96) 0%, rgba(255, 252, 245, 0.82) 58%, rgba(255, 252, 245, 0) 90%)",
-          // Subtle top-left lavender into soft sakura pink glow
-          "radial-gradient(circle at 4% 4%, rgba(190, 148, 255, 0.34) 0%, rgba(255, 182, 230, 0.22) 26%, rgba(255, 214, 240, 0) 50%)",
-          // Subtle upper-right periwinkle-lavender wash
-          "radial-gradient(circle at 96% 6%, rgba(176, 188, 255, 0.32) 0%, rgba(206, 222, 255, 0.2) 24%, rgba(224, 234, 255, 0) 48%)",
-          // Subtle lower-left sky / periwinkle blue glow
-          "radial-gradient(circle at 4% 80%, rgba(168, 206, 255, 0.34) 0%, rgba(206, 224, 255, 0.2) 24%, rgba(222, 234, 255, 0) 48%)",
-          // Subtle bottom-left corner lilac-pink accent
-          "radial-gradient(circle at 10% 98%, rgba(224, 166, 255, 0.24) 0%, rgba(255, 196, 238, 0.14) 22%, rgba(255, 214, 242, 0) 44%)",
-          // Subtle bottom-right sakura pink into lavender glow
-          "radial-gradient(circle at 96% 95%, rgba(196, 150, 255, 0.32) 0%, rgba(255, 178, 224, 0.24) 24%, rgba(255, 208, 236, 0) 48%)",
-          // Cream-forward base diagonal wash
-          "linear-gradient(135deg, #f3e8ff 0%, #fff3f8 18%, #fffdf7 46%, #fffcf5 78%, #fcebf6 100%)",
-        ].join(", "),
-      }}
+      style={{ backgroundColor: "#fffdf7" }}
     >
-      {/* Sweeping diagonal painterly & cel-shaded ribbons */}
-      <svg
-        className="absolute inset-0 h-full w-full"
-        viewBox="0 0 1600 1000"
-        preserveAspectRatio="xMidYMid slice"
-      >
-        <defs>
-          <filter id={softBlurId} x="-15%" y="-15%" width="130%" height="130%">
-            <feGaussianBlur stdDeviation="20" />
-          </filter>
-
-          <linearGradient id={`${uid}-pink-slash`} x1="0%" y1="100%" x2="100%" y2="0%">
-            <stop offset="0%" stopColor="#ffaddf" stopOpacity="0.34" />
-            <stop offset="55%" stopColor="#ffd4ef" stopOpacity="0.22" />
-            <stop offset="100%" stopColor="#fffdf7" stopOpacity="0" />
-          </linearGradient>
-
-          <linearGradient id={`${uid}-lilac-slash`} x1="0%" y1="100%" x2="100%" y2="0%">
-            <stop offset="0%" stopColor="#c4a3ff" stopOpacity="0.3" />
-            <stop offset="50%" stopColor="#e3ccff" stopOpacity="0.18" />
-            <stop offset="100%" stopColor="#fffdf7" stopOpacity="0" />
-          </linearGradient>
-
-          <linearGradient id={`${uid}-sky-slash`} x1="0%" y1="100%" x2="100%" y2="0%">
-            <stop offset="0%" stopColor="#b0d0ff" stopOpacity="0.3" />
-            <stop offset="55%" stopColor="#d4e4ff" stopOpacity="0.18" />
-            <stop offset="100%" stopColor="#fffdf7" stopOpacity="0" />
-          </linearGradient>
-
-          <linearGradient id={`${uid}-lower-pink`} x1="15%" y1="100%" x2="85%" y2="0%">
-            <stop offset="0%" stopColor="#ffb3e2" stopOpacity="0.32" />
-            <stop offset="60%" stopColor="#ffd8f0" stopOpacity="0.18" />
-            <stop offset="100%" stopColor="#fffdf7" stopOpacity="0" />
-          </linearGradient>
-        </defs>
-
-        {/* Soft blurred under-ribbons for dreamy pastel blending */}
-        <g filter={`url(#${softBlurId})`}>
-          <path
-            d="M -120 420 C 160 280, 460 110, 820 -80 L 1060 -80 C 680 170, 320 390, -120 560 Z"
-            fill={`url(#${uid}-pink-slash)`}
-          />
-          <path
-            d="M 780 1080 C 1080 860, 1340 660, 1720 410 L 1720 680 C 1420 870, 1180 1000, 1020 1080 Z"
-            fill={`url(#${uid}-lower-pink)`}
-          />
-          <path
-            d="M -80 960 C 260 760, 560 560, 920 320 C 660 560, 320 820, 60 1060 Z"
-            fill={`url(#${uid}-sky-slash)`}
-          />
-        </g>
-
-        {/* Crisp cel-shaded diagonal brush streaks (top-left) */}
-        <path
-          d="M -60 355 L 430 65 L 590 -40 L 760 -40 L 340 225 L 155 320 L 210 270 L -60 415 Z"
-          fill={`url(#${uid}-pink-slash)`}
-          opacity="0.48"
-        />
-        <path
-          d="M -40 210 L 320 -30 L 420 -30 L 95 170 L 155 125 L -40 250 Z"
-          fill="#cbb0ff"
-          opacity="0.18"
-        />
-
-        {/* Upper-right tapered periwinkle/lavender streaks */}
-        <path
-          d="M 1020 220 L 1460 -40 L 1640 -40 L 1180 230 L 1280 155 L 1055 280 Z"
-          fill={`url(#${uid}-lilac-slash)`}
-          opacity="0.46"
-        />
-        <path
-          d="M 940 310 L 1380 40 L 1420 20 L 1045 265 Z"
-          fill="#bcc8ff"
-          opacity="0.22"
-        />
-
-        {/* Lower-left sweeping lavender/blue streaks */}
-        <path
-          d="M -40 1020 L 480 680 L 660 560 L 440 735 L 540 655 L 120 1020 Z"
-          fill={`url(#${uid}-lilac-slash)`}
-          opacity="0.42"
-        />
-        <path
-          d="M -40 940 L 240 760 L 265 752 L 15 940 Z"
-          fill="#ffffff"
-          opacity="0.36"
-        />
-
-        {/* Lower-right pink & violet brush ribbons */}
-        <path
-          d="M 860 1040 L 1640 530 L 1640 740 L 1160 1040 Z"
-          fill={`url(#${uid}-lower-pink)`}
-          opacity="0.46"
-        />
-        <path
-          d="M 730 1040 L 1165 760 L 1190 755 L 820 1040 Z"
-          fill="#cbb0ff"
-          opacity="0.26"
-        />
-        <path
-          d="M 1340 725 C 1395 690, 1445 660, 1460 668 C 1472 675, 1425 710, 1365 745 C 1335 762, 1315 742, 1340 725 Z"
-          fill="#ffaddf"
-          opacity="0.32"
-        />
-      </svg>
-
       {/* Corner-anchored graduated comic halftone clusters & 4-point sparkles */}
       {/* Top-Left Corner */}
       <svg
@@ -301,8 +176,8 @@ export default function SiteBackground() {
         <FourPointStar cx={352} cy={446} outer={24} inner={4.5} fill="#a37ae8" opacity={0.52} />
       </svg>
 
-      {/* Subtle fine matte print grain */}
-      <svg className="absolute inset-0 h-full w-full opacity-[0.045] mix-blend-multiply">
+      {/* Subtle fine matte print grain / dither texture */}
+      <svg className="absolute inset-0 h-full w-full opacity-[0.06] mix-blend-multiply">
         <filter id={grainId}>
           <feTurbulence
             type="fractalNoise"
