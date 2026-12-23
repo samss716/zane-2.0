@@ -4,6 +4,7 @@ import { createBrowserRouter, RouterProvider, Navigate } from "react-router-dom"
 import "./index.css";
 import App from "./App.jsx";
 import HomePage from "./pages/HomePage.jsx";
+import About from "./pages/About.jsx";
 import Portfolio from "./pages/Portfolio.jsx";
 import TradLayout from "./components/TradLayout.jsx";
 import TradStrip from "./components/TradStrip.jsx";
@@ -12,6 +13,7 @@ import BookClubCaseStudy from "./pages/case-studies/BookClubCaseStudy.jsx";
 import InteriorDesignCaseStudy from "./pages/case-studies/InteriorDesignCaseStudy.jsx";
 import ThePressCaseStudy from "./pages/case-studies/ThePressCaseStudy.jsx";
 import NewMediaCaseStudy from "./pages/case-studies/NewMediaCaseStudy.jsx";
+import LettersCaseStudy from "./pages/case-studies/LettersCaseStudy.jsx";
 
 const ThreeDModels = lazy(() => import("./pages/ThreeDModels.jsx"));
 const Simulations = lazy(() => import("./pages/Simulations.jsx"));
@@ -28,6 +30,11 @@ const router = createBrowserRouter([
       {
         path: "/",
         element: <HomePage />,
+      },
+
+      {
+        path: "/about",
+        element: <About />,
       },
 
       {
@@ -54,6 +61,7 @@ const router = createBrowserRouter([
       },
 
       { path: "/web-design", element: <WebDesigns /> },
+      { path: "/letters-band-case-study", element: <LettersCaseStudy /> },
       { path: "/book-club-case-study", element: <BookClubCaseStudy /> },
       { path: "/interior-design-case-study", element: <InteriorDesignCaseStudy /> },
       { path: "/the-press-case-study", element: <ThePressCaseStudy /> },

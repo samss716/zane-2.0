@@ -17,7 +17,7 @@ export default function PortfolioPanels() {
       {/* Grid */}
       <div className="grid gap-10 sm:grid-cols-2 lg:grid-cols-2">
         <Card
-          imageSrc="/media/3dmodels/coach-bag.png"
+          imageSrc="/media/espresso/Trial4.png"
           title="3D Works & Animations"
           imageScaleClass="scale-[1.3]"
           imageAspectClass="aspect-[945/1021] h-full mx-auto"
@@ -36,14 +36,14 @@ export default function PortfolioPanels() {
           onClick={() => navigate("/portfolio/3d-models")}
         /> 
         <Card
-          imageSrc="/media/helmet_normal_map.png"
+          imageSrc="/shaders/normal.jpeg"
           title="Shaders"
           onClick={() => {
             window.location.href = "/shaders/index.html";
           }}
         />
         <Card
-          imageSrc="/media/web/rndtbl/rtcs.png"
+          imageSrc="/media/web/letters-cover.png"
           title="Web Designs & Case Studies"
           onClick={() => navigate("/web-design")}
         />

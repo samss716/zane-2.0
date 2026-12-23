@@ -8,7 +8,7 @@ export default function Navbar() {
 
   const items = [
     { label: "Portfolio", target: "portfolio" },
-    { label: "About Me", target: "about" },
+    { label: "About Me", route: "/about" },
    /* { label: "Contact", target: "contact" }, */
   ];
 
@@ -17,13 +17,20 @@ export default function Navbar() {
     if (el) el.scrollIntoView({ behavior: "smooth", block: "start" });
   };
 
-  const handleNavClick = async (target) => {
+  const handleNavClick = async (item) => {
     setOpen(false);
+    if (item.route) {
+      if (location.pathname !== item.route) {
+        navigate(item.route, { state: { from: location.pathname } });
+      }
+      return;
+    }
+
     if (location.pathname !== "/") {
       await navigate("/");
-      setTimeout(() => scrollToId(target), 0);
+      setTimeout(() => scrollToId(item.target), 0);
     } else {
-      scrollToId(target);
+      scrollToId(item.target);
     }
   };
 
@@ -33,7 +40,7 @@ export default function Navbar() {
       <nav className="relative mx-auto flex h-full max-w-7xl items-center justify-between px-6 sm:px-8 lg:px-12">
         {/* Left brand */}
         <button
-          onClick={() => handleNavClick("hero")}
+          onClick={() => handleNavClick({ target: "hero" })}
           className="text-2xl font-extrabold tracking-tight leading-none"
           aria-label="Go to top"
         >
@@ -43,9 +50,9 @@ export default function Navbar() {
         {/* Desktop menu (≥ lg) */}
         <ul className="hidden lg:flex items-center justify-end gap-10">
           {items.map((it) => (
-            <li key={it.target}>
+            <li key={it.label}>
               <button
-                onClick={() => handleNavClick(it.target)}
+                onClick={() => handleNavClick(it)}
                 className="text-sm font-medium text-gray-900 transition-colors hover:text-gray-600"
               >
                 {it.label}
@@ -77,9 +84,9 @@ export default function Navbar() {
           >
           <ul className="mx-auto max-w-7xl px-6 sm:px-8 lg:px-12 py-2 space-y-2">
             {items.map((it) => (
-              <li key={it.target}>
+              <li key={it.label}>
                 <button
-                  onClick={() => handleNavClick(it.target)}
+                  onClick={() => handleNavClick(it)}
                   className="block w-full rounded-md px-3 py-3 text-left text-base font-medium transition-colors hover:bg-black/5"
                 >
                   {it.label}

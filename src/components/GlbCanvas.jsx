@@ -23,10 +23,12 @@ export default function GlbCanvas({
   url = "/lumiaabstract.glb",  
   rotation = [0, 0.25, 0],
   scale = 1,
+  cameraPosition = [0, 0, 3],
+  fov = 35,
   interactive = true,     // set true to allow drag rotation
 }) {
   return (
-    <Canvas camera={{ position: [0, 0, 3], fov: 35 }}>
+    <Canvas camera={{ position: cameraPosition, fov }}>
       <ambientLight intensity={0.7} />
       <directionalLight position={[2, 3, 5]} intensity={1.1} />
 

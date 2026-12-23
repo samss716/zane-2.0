@@ -1,9 +1,16 @@
 [
   {
-  "id": "w5",
-  "title": "Interior Design Portfolio",
-  "thumb": "/media/web/figma-1.png",
-  "href": "/interior-design-case-study"
+    "id": "w1",
+    "title": "Letters, DTX",
+    "thumb": "/media/web/letters-cover.png",
+    "href": "/letters-band-case-study"
+  },
+  
+   {
+  "id": "w4",
+  "title": "Book Club App",
+  "thumb": "/media/web/rndtbl/rtcs.png",
+  "href": "/book-club-case-study"
   },
   {
     "id": "w2",
@@ -19,8 +26,9 @@
   },
   {
   "id": "w4",
-  "title": "Book Club App",
-  "thumb": "/media/web/rndtbl/rtcs.png",
-  "href": "/book-club-case-study"
+  "title": "Interior Design Portfolio",
+  "thumb": "/media/web/figma-1.png",
+  "href": "/interior-design-case-study"
   }
+
 ]
