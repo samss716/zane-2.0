@@ -7,7 +7,7 @@ export default function Navbar() {
   const navigate = useNavigate();
 
   const items = [
-    { label: "Portfolio", target: "portfolio" },
+  /*  { label: "Portfolio", target: "portfolio" },*/
     { label: "About Me", route: "/about" },
    /* { label: "Contact", target: "contact" }, */
   ];
