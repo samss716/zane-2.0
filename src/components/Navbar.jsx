@@ -44,7 +44,7 @@ export default function Navbar() {
           className="text-2xl font-extrabold tracking-tight leading-none"
           aria-label="Go to top"
         >
-          Zane
+          Samantha Zane
         </button>
 
         {/* Desktop menu (≥ lg) */}

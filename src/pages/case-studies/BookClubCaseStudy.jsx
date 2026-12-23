@@ -44,7 +44,7 @@ export default function BookClubCaseStudy() {
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-start">
 
       <div>
-        <p className="mb-3 text-sm font-semibold uppercase tracking-[0.12em] text-orange-500">
+        <p className="mb-3 font-bricolage text-sm font-semibold uppercase tracking-[0.14em] text-[#4c79e6]">
           Context
         </p>
         <h2 className="font-bricolage text-3xl tracking-tight text-gray-900">
@@ -81,7 +81,7 @@ To support this, I introduced AI-assisted tools designed to facilitate balanced 
         id="research"
         className="mx-auto w-full max-w-7xl px-6 py-16 sm:px-8 lg:px-12"
       >
-        <p className="mb-3 text-sm font-semibold uppercase tracking-[0.12em] text-orange-500">
+        <p className="mb-3 font-bricolage text-sm font-semibold uppercase tracking-[0.14em] text-[#4c79e6]">
           Research
         </p>
         <h2 className="font-bricolage text-3xl tracking-tight text-gray-900">
@@ -124,7 +124,7 @@ To support this, I introduced AI-assisted tools designed to facilitate balanced 
         </div>
           
           {/*insight card*/}
-         <div className="mt-12 rounded-2xl bg-gray-50 p-8 sm:p-10">
+         <div className="mt-12 rounded-2xl border border-black/[0.06] bg-white/60 p-8 shadow-sm backdrop-blur-sm sm:p-10">
     <h3 className="text-lg font-semibold text-gray-900">
       Key Findings
     </h3>
@@ -193,7 +193,7 @@ To support this, I introduced AI-assisted tools designed to facilitate balanced 
         id="design"
         className="mx-auto w-full max-w-7xl px-6 py-16 sm:px-8 lg:px-12"
       >
-        <p className="mb-3 text-sm font-semibold uppercase tracking-[0.12em] text-orange-500">
+        <p className="mb-3 font-bricolage text-sm font-semibold uppercase tracking-[0.14em] text-[#4c79e6]">
           Design
         </p>
         <h2 className="font-bricolage text-3xl tracking-tight text-gray-900">
@@ -221,7 +221,7 @@ To support this, I introduced AI-assisted tools designed to facilitate balanced 
         id="prototyping"
         className="mx-auto w-full max-w-7xl px-6 py-16 sm:px-8 lg:px-12"
       >
-        <p className="mb-3 text-sm font-semibold uppercase tracking-[0.12em] text-orange-500">
+        <p className="mb-3 font-bricolage text-sm font-semibold uppercase tracking-[0.14em] text-[#4c79e6]">
           Prototyping
         </p>
         <h2 className="font-bricolage text-3xl tracking-tight text-gray-900">
@@ -236,7 +236,7 @@ To support this, I introduced AI-assisted tools designed to facilitate balanced 
         id="APIS"
         className="mx-auto w-full max-w-7xl px-6 py-16 sm:px-8 lg:px-12"
       >
-        <p className="mb-3 text-sm font-semibold uppercase tracking-[0.12em] text-orange-500">
+        <p className="mb-3 font-bricolage text-sm font-semibold uppercase tracking-[0.14em] text-[#4c79e6]">
           APIs
         </p>
         <h2 className="font-bricolage text-3xl tracking-tight text-gray-900">
@@ -259,7 +259,7 @@ To support this, I introduced AI-assisted tools designed to facilitate balanced 
           id="TechStack"
           className="mx-auto w-full max-w-7xl px-6 py-16 sm:px-8 lg:px-12"
         >
-        <p className="mb-3 text-sm font-semibold uppercase tracking-[0.12em] text-orange-500">
+        <p className="mb-3 font-bricolage text-sm font-semibold uppercase tracking-[0.14em] text-[#4c79e6]">
           Tech Stack & AI Integration
         </p>
         <h2 className="font-bricolage text-3xl tracking-tight text-gray-900">

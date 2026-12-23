@@ -6,7 +6,7 @@ export default function CaseStudyHero({
   video,
 }) {
   return (
-    <section className="relative isolate flex min-h-[42vh] items-end overflow-hidden bg-[#f5f5f5]">
+    <section className="relative isolate flex min-h-[42vh] items-end overflow-hidden bg-white/40">
       {video ? (
         <video
           src={video}

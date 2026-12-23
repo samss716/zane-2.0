@@ -44,7 +44,7 @@ This project explores the design of a modern, conversion-focused website that ba
         id="context"
         className="mx-auto w-full max-w-7xl px-6 py-16 sm:px-8 lg:px-12"
       >
-        <p className="mb-3 text-sm font-semibold uppercase tracking-[0.12em] text-orange-500">
+        <p className="mb-3 font-bricolage text-sm font-semibold uppercase tracking-[0.14em] text-[#4c79e6]">
           Context
         </p>
         <h2 className="font-bricolage text-3xl tracking-tight text-gray-900">
@@ -59,7 +59,7 @@ This project explores the design of a modern, conversion-focused website that ba
         id="research"
         className="mx-auto w-full max-w-7xl px-6 py-16 sm:px-8 lg:px-12"
       >
-        <p className="mb-3 text-sm font-semibold uppercase tracking-[0.12em] text-orange-500">
+        <p className="mb-3 font-bricolage text-sm font-semibold uppercase tracking-[0.14em] text-[#4c79e6]">
           Research
         </p>
         <h2 className="font-bricolage text-3xl tracking-tight text-gray-900">
@@ -75,7 +75,7 @@ This project explores the design of a modern, conversion-focused website that ba
         id="targetaudience"
         className="mx-auto w-full max-w-7xl px-6 py-16 sm:px-8 lg:px-12"
       >
-        <p className="mb-3 text-sm font-semibold uppercase tracking-[0.12em] text-orange-500">
+        <p className="mb-3 font-bricolage text-sm font-semibold uppercase tracking-[0.14em] text-[#4c79e6]">
           Target Audience
         </p>
         <h2 className="font-bricolage text-3xl tracking-tight text-gray-900">
@@ -90,7 +90,7 @@ This project explores the design of a modern, conversion-focused website that ba
         id="painpoints"
         className="mx-auto w-full max-w-7xl px-6 py-16 sm:px-8 lg:px-12"
       >
-        <p className="mb-3 text-sm font-semibold uppercase tracking-[0.12em] text-orange-500">
+        <p className="mb-3 font-bricolage text-sm font-semibold uppercase tracking-[0.14em] text-[#4c79e6]">
           Pain Points
         </p>
         <h2 className="font-bricolage text-3xl tracking-tight text-gray-900">
@@ -105,7 +105,7 @@ This project explores the design of a modern, conversion-focused website that ba
         id="seoandanalytics"
         className="mx-auto w-full max-w-7xl px-6 py-16 sm:px-8 lg:px-12"
       >
-        <p className="mb-3 text-sm font-semibold uppercase tracking-[0.12em] text-orange-500">
+        <p className="mb-3 font-bricolage text-sm font-semibold uppercase tracking-[0.14em] text-[#4c79e6]">
           SEO and Analytics
         </p>
         <h2 className="font-bricolage text-3xl tracking-tight text-gray-900">
@@ -120,7 +120,7 @@ This project explores the design of a modern, conversion-focused website that ba
         id="design"
         className="mx-auto w-full max-w-7xl px-6 py-16 sm:px-8 lg:px-12"
       >
-        <p className="mb-3 text-sm font-semibold uppercase tracking-[0.12em] text-orange-500">
+        <p className="mb-3 font-bricolage text-sm font-semibold uppercase tracking-[0.14em] text-[#4c79e6]">
           Design
         </p>
         <h2 className="font-bricolage text-3xl tracking-tight text-gray-900">
@@ -136,7 +136,7 @@ This project explores the design of a modern, conversion-focused website that ba
         id="prototyping"
         className="mx-auto w-full max-w-7xl px-6 py-16 sm:px-8 lg:px-12"
       >
-        <p className="mb-3 text-sm font-semibold uppercase tracking-[0.12em] text-orange-500">
+        <p className="mb-3 font-bricolage text-sm font-semibold uppercase tracking-[0.14em] text-[#4c79e6]">
           Prototyping
         </p>
         <h2 className="font-bricolage text-3xl tracking-tight text-gray-900">

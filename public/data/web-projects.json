@@ -2,30 +2,29 @@
   {
     "id": "w1",
     "title": "Letters, DTX",
-    "thumb": "/media/web/letters-cover.png",
+    "thumb": "/media/web/letters/letters-cover.png",
     "href": "/letters-band-case-study"
   },
-  
    {
-  "id": "w4",
+  "id": "w2",
   "title": "Book Club App",
   "thumb": "/media/web/rndtbl/rtcs.png",
   "href": "/book-club-case-study"
   },
   {
-    "id": "w2",
+    "id": "w3",
+    "title": "Solution Owners Hub",
+    "thumb": "/media/web/SO/SO-low-fidelity.png",
+    "href": "/so-case-study"
+  },
+   {
+    "id": "w4",
     "title": "The Press",
     "thumb": "/media/web/figma-2.png",
     "href": "/the-press-case-study"
   },
   {
-    "id": "w3",
-    "title": "New Media Cooperative",
-    "thumb": "/media/web/nmc.png",
-    "href": "/new-media-case-study"
-  },
-  {
-  "id": "w4",
+  "id": "w5",
   "title": "Interior Design Portfolio",
   "thumb": "/media/web/figma-1.png",
   "href": "/interior-design-case-study"

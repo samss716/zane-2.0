@@ -10,6 +10,7 @@ import TradLayout from "./components/TradLayout.jsx";
 import TradStrip from "./components/TradStrip.jsx";
 import WebDesigns from "./pages/WebDesigns.jsx";
 import BookClubCaseStudy from "./pages/case-studies/BookClubCaseStudy.jsx";
+import SOCaseStudy from "./pages/case-studies/SOCaseStudy.jsx";
 import InteriorDesignCaseStudy from "./pages/case-studies/InteriorDesignCaseStudy.jsx";
 import ThePressCaseStudy from "./pages/case-studies/ThePressCaseStudy.jsx";
 import NewMediaCaseStudy from "./pages/case-studies/NewMediaCaseStudy.jsx";
@@ -63,6 +64,7 @@ const router = createBrowserRouter([
       { path: "/web-design", element: <WebDesigns /> },
       { path: "/letters-band-case-study", element: <LettersCaseStudy /> },
       { path: "/book-club-case-study", element: <BookClubCaseStudy /> },
+      { path: "/so-case-study", element: <SOCaseStudy /> },
       { path: "/interior-design-case-study", element: <InteriorDesignCaseStudy /> },
       { path: "/the-press-case-study", element: <ThePressCaseStudy /> },
       { path: "/new-media-case-study", element: <NewMediaCaseStudy /> }

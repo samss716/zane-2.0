@@ -1,7 +1,7 @@
 function InfoBlock({ label, children }) {
   return (
     <div>
-      <p className="mb-3 text-sm font-semibold uppercase tracking-[0.12em] text-orange-500">
+      <p className="mb-3 font-bricolage text-sm font-semibold uppercase tracking-[0.14em] text-[#4c79e6]">
         {label}
       </p>
       <div className="text-base leading-8 text-gray-700">
@@ -33,7 +33,7 @@ export default function CaseStudyOverview({
         <InfoBlock label="Responsibilities">
           <ul className="space-y-3">
             {responsibilities.map((item) => (
-              <li key={item} className="border-l-2 border-blue-200 pl-4">
+              <li key={item} className="border-l-2 border-[#86acf2]/75 pl-4">
                 {item}
               </li>
             ))}
@@ -43,7 +43,7 @@ export default function CaseStudyOverview({
         <InfoBlock label="Impact">
           <ul className="space-y-3">
             {impact.map((item) => (
-              <li key={item} className="border-l-2 border-blue-200 pl-4">
+              <li key={item} className="border-l-2 border-[#86acf2]/75 pl-4">
                 {item}
               </li>
             ))}

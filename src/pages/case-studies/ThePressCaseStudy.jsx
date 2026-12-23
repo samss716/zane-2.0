@@ -38,7 +38,7 @@ export default function ThePressCaseStudy() {
         id="context"
         className="mx-auto w-full max-w-7xl px-6 py-16 sm:px-8 lg:px-12"
       >
-        <p className="mb-3 text-sm font-semibold uppercase tracking-[0.12em] text-orange-500">
+        <p className="mb-3 font-bricolage text-sm font-semibold uppercase tracking-[0.14em] text-[#4c79e6]">
           Context
         </p>
         <h2 className="font-bricolage text-3xl tracking-tight text-gray-900">
@@ -53,7 +53,7 @@ export default function ThePressCaseStudy() {
         id="research"
         className="mx-auto w-full max-w-7xl px-6 py-16 sm:px-8 lg:px-12"
       >
-        <p className="mb-3 text-sm font-semibold uppercase tracking-[0.12em] text-orange-500">
+        <p className="mb-3 font-bricolage text-sm font-semibold uppercase tracking-[0.14em] text-[#4c79e6]">
           Research
         </p>
         <h2 className="font-bricolage text-3xl tracking-tight text-gray-900">
@@ -68,7 +68,7 @@ export default function ThePressCaseStudy() {
         id="prototyping"
         className="mx-auto w-full max-w-7xl px-6 py-16 sm:px-8 lg:px-12"
       >
-        <p className="mb-3 text-sm font-semibold uppercase tracking-[0.12em] text-orange-500">
+        <p className="mb-3 font-bricolage text-sm font-semibold uppercase tracking-[0.14em] text-[#4c79e6]">
           Prototyping
         </p>
         <h2 className="font-bricolage text-3xl tracking-tight text-gray-900">
