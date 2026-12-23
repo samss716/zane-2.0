@@ -4,10 +4,10 @@ export default function PortfolioPanels() {
   const navigate = useNavigate();
 
   return (
-    <section className="mx-auto w-full max-w-6xl px-6 sm:px-8 lg:px-12 py-16">
+    <section className="mx-auto w-full max-w-6xl px-6 sm:px-8 lg:px-12 py-8 md:py-10">
       
       {/* Heading */}
-      <div className="mb-10">
+      <div className="mb-7">
         <h2 className="text-3xl md:text-4xl font-semibold tracking-tight">
           Portfolio Works
         </h2>
@@ -43,7 +43,7 @@ export default function PortfolioPanels() {
           }}
         />
         <Card
-          imageSrc="/media/web/letters-cover.png"
+          imageSrc="/media/web/letters/letters-cover.png"
           title="Web Designs & Case Studies"
           onClick={() => navigate("/web-design")}
         />
