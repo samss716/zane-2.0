@@ -1,7 +1,13 @@
 import { useNavigate } from "react-router-dom";
+import { saveScrollPosition } from "../utils/scrollMemory.js";
 
 export default function PortfolioPanels() {
   const navigate = useNavigate();
+
+  const openRoute = (path) => {
+    saveScrollPosition("/", window.scrollY);
+    navigate(path);
+  };
 
   return (
     <section className="mx-auto w-full max-w-6xl px-6 sm:px-8 lg:px-12 py-8 md:py-10">
@@ -33,24 +39,26 @@ export default function PortfolioPanels() {
               "linear-gradient(180deg, #d7d9db 0%, #dddfe1 38%, #e2e3e5 56%, #eaeaea 69%, #e6e6e6 100%)",
             ].join(", "),
           }}
-          onClick={() => navigate("/portfolio/3d-models")}
+          onClick={() => openRoute("/portfolio/3d-models")}
         /> 
         <Card
           imageSrc="/shaders/normal.jpeg"
           title="Shaders"
           onClick={() => {
+            saveScrollPosition("/", window.scrollY);
             window.location.href = "/shaders/index.html";
           }}
         />
         <Card
           imageSrc="/media/web/letters/letters-cover.png"
           title="Web Designs & Case Studies"
-          onClick={() => navigate("/web-design")}
+          onClick={() => openRoute("/web-design")}
         />
         <Card
           imageSrc="/media/traditional/bird.jpeg"
           title="Traditional Works"
-          onClick={() => navigate("/traditional/portraits")}
+          imagePositionClass="object-[center_8%]"
+          onClick={() => openRoute("/traditional/portraits")}
         />
       </div>
     </section>
@@ -62,6 +70,7 @@ function Card({
   imageSrc,
   onClick,
   imageAspectClass = "inset-0 w-full h-full",
+  imagePositionClass = "object-center",
   imageScaleClass = "",
   imageMaskStyle,
   cardBackdropStyle,
@@ -82,7 +91,7 @@ function Card({
           <img
             src={imageSrc}
             alt={title}
-            className="h-full w-full object-cover"
+            className={`h-full w-full object-cover ${imagePositionClass}`}
           />
         </div>
       </div>

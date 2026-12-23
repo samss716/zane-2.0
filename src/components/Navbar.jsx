@@ -27,8 +27,8 @@ export default function Navbar() {
     }
 
     if (location.pathname !== "/") {
-      await navigate("/");
-      setTimeout(() => scrollToId(item.target), 0);
+      await navigate("/", { state: { scrollTo: item.target } });
+      setTimeout(() => scrollToId(item.target), 50);
     } else {
       scrollToId(item.target);
     }

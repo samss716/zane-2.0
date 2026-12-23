@@ -1,4 +1,5 @@
 import { NavLink, Outlet } from "react-router-dom";
+import BackButton from "./BackButton.jsx";
 
 export default function TradLayout() {
   return (
@@ -26,13 +27,17 @@ export default function TradLayout() {
 
       {/* Row: sidebar + horizontal scroller */}
       <section className="mx-auto w-full max-w-7xl px-6 sm:px-8 lg:px-12 py-10 over">
+        <div className="mb-6">
+          <BackButton to="/" label="Back to Home" />
+        </div>
+
         <div className="flex flex-col gap-5 md:flex-row md:items-start md:gap-6">
           {/* LEFT: sidebar (sticky) */}
           <aside className="md:sticky md:top-[calc(4rem+1px)] md:w-56 lg:w-64 shrink-0">
             <h3 className="mb-4 text-xs tracking-[0.2em] text-gray-500">
               COLLECTIONS
             </h3>
-            <nav className="flex flex-row gap-4 md:flex-col md:gap-2">
+            <nav className="flex flex-row flex-wrap gap-4 md:flex-col md:gap-2">
               <SideTab to="/traditional/portraits" label="Portraits" />
               <SideTab to="/traditional/figure-studies" label="Figure studies" />
               <SideTab to="/traditional/milk-collection" label="Milk collection" />

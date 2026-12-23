@@ -1,5 +1,7 @@
 import { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
+import BackButton from "../components/BackButton.jsx";
+import { saveScrollPosition } from "../utils/scrollMemory.js";
 
 export default function WebDesigns() {
   const [items, setItems] = useState([]);
@@ -44,6 +46,12 @@ export default function WebDesigns() {
 
       {/* Grid */}
       <section className="mx-auto w-full max-w-7xl px-6 sm:px-8 lg:px-12 py-10">
+        <div className="mb-6">
+          <BackButton to="/" label="Back to Home" />
+        </div>
+
+        {err && <p className="mb-4 text-sm text-red-600">{err}</p>}
+
         <div className="grid gap-6 md:gap-8 grid-cols-1 sm:grid-cols-2 lg:grid-cols-3">
           {items.map(it => (
             <Card key={it.id} item={it} />
@@ -68,7 +76,11 @@ function Card({ item }) {
   );
 
   return item.href ? (
-  <Link to={item.href} className="block group">
+  <Link
+    to={item.href}
+    onClick={() => saveScrollPosition("/web-design", window.scrollY)}
+    className="block group"
+  >
     {content}
     <div className="mt-2 text-sm text-gray-700 group-hover:text-gray-900">
       {item.title}

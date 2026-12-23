@@ -4,6 +4,7 @@ export default function CaseStudyHero({
   subtitle,
   image,
   video,
+  mediaPositionClass = "object-center",
 }) {
   return (
     <section className="relative isolate flex min-h-[42vh] items-end overflow-hidden bg-white/40">
@@ -15,14 +16,14 @@ export default function CaseStudyHero({
           loop
           playsInline
           aria-hidden="true"
-          className="absolute inset-0 z-0 h-full w-full object-cover"
+          className={`absolute inset-0 z-0 h-full w-full object-cover ${mediaPositionClass}`}
         />
       ) : image ? (
         <img
           src={image}
           alt=""
           aria-hidden="true"
-          className="absolute inset-0 z-0 h-full w-full object-cover"
+          className={`absolute inset-0 z-0 h-full w-full object-cover ${mediaPositionClass}`}
         />
       ) : null}
 

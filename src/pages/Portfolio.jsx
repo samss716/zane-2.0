@@ -1,17 +1,18 @@
 import { NavLink, Outlet } from "react-router-dom";
+import BackButton from "../components/BackButton.jsx";
 
 export default function Portfolio() {
   return (
     <main className="relative min-h-screen pt-20">
-      {/* Hero placeholder */}
+      {/* Hero */}
       <section
         id="portfolio-hero"
-        className="relative flex h-[35vh] items-center justify-center"
+        className="relative py-4 md:py-6"
       >
         <div className="mx-auto w-full max-w-6xl px-6 sm:px-8 lg:px-12">
-           <div className="relative overflow-hidden rounded-2xl shadow-sm ring-1 ring-black/5 mb-4">
+          <div className="relative overflow-hidden rounded-2xl shadow-sm ring-1 ring-black/5">
             <video
-              className="h-[35vh] md:h-[50vh] w-full object-cover"
+              className="block h-[26vh] w-full object-cover sm:h-[34vh] md:h-[42vh]"
               src="/media/lumia-abstract.mp4" 
               autoPlay
               muted
@@ -25,8 +26,8 @@ export default function Portfolio() {
       </section>
 
       {/* Page-local nav (tabs) */}
-      <div className="sticky top-16 z-40 border-b bg-white/90 backdrop-blur supports-[backdrop-filter]:bg-white/70 shadow-sm">
-        <nav className="mx-auto flex max-w-6xl items-center gap-6 px-6 sm:px-8 lg:px-12 h-12">
+      <div className="sticky top-16 z-40 border-y border-black/[0.06] bg-[#fffdf7]/90 shadow-sm backdrop-blur-md">
+        <nav className="mx-auto flex h-12 max-w-6xl items-center gap-6 overflow-x-auto whitespace-nowrap px-6 sm:px-8 lg:px-12">
           <Tab to="/portfolio/3d-models" label="3D Models" />
           <Tab to="/portfolio/espresso-collection" label="Espresso Collection" />
         {/*  <Tab to="/portfolio/fluid-sims" label="Fluid Sims" /> */}
@@ -36,8 +37,11 @@ export default function Portfolio() {
         </nav>
       </div>
 
-      {/* Child content (you can build these later) */}
-      <section className="mx-auto w-full max-w-6xl px-6 sm:px-8 lg:px-12 py-10">
+      {/* Child content */}
+      <section className="mx-auto w-full max-w-6xl px-6 sm:px-8 lg:px-12 py-8 sm:py-10">
+        <div className="mb-6">
+          <BackButton to="/" label="Back to Home" />
+        </div>
         <Outlet />
       </section>
     </main>
