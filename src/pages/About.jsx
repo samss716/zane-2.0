@@ -116,24 +116,27 @@ export default function About() {
         <div className="mx-auto flex min-h-full w-full max-w-4xl items-center justify-center px-6 py-14 sm:px-8 lg:px-12">
           <div className="grid w-full items-center gap-10 md:grid-cols-[1fr_1.15fr] md:gap-14">
             {/* Left: Interactive 3D GLB Canvas */}
-            <div className="h-[260px] w-full overflow-hidden rounded-2xl border border-black/[0.06] bg-white/40 shadow-[0_8px_30px_rgba(0,0,0,0.05)] backdrop-blur-md sm:h-[300px] md:h-[360px]">
-              <Suspense
-                fallback={
-                  <div className="flex h-full w-full items-center justify-center">
-                    <span className="text-sm text-gray-400">
-                      Loading 3D model...
-                    </span>
-                  </div>
-                }
-              >
-                <GlbCanvas
-                  url="/lumiaabstract.glb"
-                  rotation={[0, 0.2, 0]}
-                  scale={1}
-                  cameraPosition={[0, 0, 5]}
-                  interactive={true}
-                />
-              </Suspense>
+            <div>
+              <div className="h-[260px] w-full overflow-hidden rounded-2xl border border-black/[0.06] bg-white/40 shadow-[0_8px_30px_rgba(0,0,0,0.05)] backdrop-blur-md sm:h-[300px] md:h-[360px]">
+                <Suspense
+                  fallback={
+                    <div className="flex h-full w-full items-center justify-center">
+                      <span className="text-sm text-gray-400">
+                        Loading 3D model...
+                      </span>
+                    </div>
+                  }
+                >
+                  <GlbCanvas
+                    url="/lumiaabstract.glb"
+                    rotation={[0, 0.2, 0]}
+                    scale={1}
+                    cameraPosition={[0, 0, 5]}
+                    interactive={true}
+                  />
+                </Suspense>
+              </div>
+              <p className="mt-2.5 text-xs text-gray-500">interactive canvas</p>
             </div>
 
             {/* Right: Profile, Bio, Links, Location & Close */}
