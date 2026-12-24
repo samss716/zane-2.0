@@ -204,7 +204,7 @@ export default function About() {
 
               <div className="mt-6 text-sm leading-snug text-gray-900">
                 <div>Fort Worth, TX</div>
-                <div>©{new Date().getFullYear()}</div>
+                <div>{new Date().getFullYear()}</div>
               </div>
 
               <button
