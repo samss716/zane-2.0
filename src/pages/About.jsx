@@ -162,7 +162,7 @@ export default function About() {
 
               <div className="mt-6 space-y-4 text-[15px] leading-relaxed text-gray-900">
                 <p>
-                  Hello! I&apos;m Zane, a New Media Artist and Developer based
+                  Hello! I&apos;m Samantha Zane, a New Media Artist and Developer based
                   in <span className="text-gray-500">Fort Worth, TX</span>. I
                   specialize in creating interactive digital experiences that
                   blend art and technology.
