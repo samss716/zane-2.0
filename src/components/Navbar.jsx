@@ -1,14 +1,12 @@
-import { useState } from "react";
 import { useLocation, useNavigate } from "react-router-dom";
 
 export default function Navbar() {
-  const [open, setOpen] = useState(false);
   const location = useLocation();
   const navigate = useNavigate();
 
   const items = [
   /*  { label: "Portfolio", target: "portfolio" },*/
-    { label: "About Me", route: "/about" },
+    { label: "Info", route: "/about" },
    /* { label: "Contact", target: "contact" }, */
   ];
 
@@ -41,14 +39,14 @@ export default function Navbar() {
         {/* Left brand */}
         <button
           onClick={() => handleNavClick({ target: "hero" })}
-          className="text-2xl font-extrabold tracking-tight leading-none"
+          className="text-xl sm:text-2xl font-extrabold tracking-tight leading-none"
           aria-label="Go to top"
         >
           Samantha Zane
         </button>
 
         {/* Desktop menu (≥ lg) */}
-        <ul className="hidden lg:flex items-center justify-end gap-10">
+        <ul className="flex items-center justify-end gap-4 sm:gap-6">
           {items.map((it) => (
             <li key={it.label}>
               <button
@@ -61,42 +59,8 @@ export default function Navbar() {
           ))}
         </ul>
 
-        {/* Mobile toggle (< lg) — hidden on large screens */}
-        <button
-          className="lg:hidden rounded-md px-3 py-2 transition-colors hover:bg-black/5"
-          onClick={() => setOpen((v) => !v)}
-          aria-label="Toggle menu"
-          aria-expanded={open}
-          aria-controls="mobile-menu"
-        >
-          {/* three-lines icon to avoid pulling extra icon */}
-          <span className="block h-0.5 w-6 bg-black mb-1" />
-          <span className="block h-0.5 w-6 bg-black mb-1" />
-          <span className="block h-0.5 w-6 bg-black" />
-        </button>
+       
       </nav>
-
-      {/* Mobile drawer (< lg) */}
-      {open && (
-        <div id="mobile-menu" className="lg:hidden">
-          <div className="relative bg-gradient-to-b from-white/95 via-white/80 to-white/70 
-          backdrop-blur-sm border-t border-black/5"
-          >
-          <ul className="mx-auto max-w-7xl px-6 sm:px-8 lg:px-12 py-2 space-y-2">
-            {items.map((it) => (
-              <li key={it.label}>
-                <button
-                  onClick={() => handleNavClick(it)}
-                  className="block w-full rounded-md px-3 py-3 text-left text-base font-medium transition-colors hover:bg-black/5"
-                >
-                  {it.label}
-                </button>
-              </li>
-            ))}
-          </ul>
-        </div>
-        </div>
-      )}
     </header>
   );
 }
