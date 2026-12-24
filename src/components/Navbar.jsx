@@ -16,7 +16,6 @@ export default function Navbar() {
   };
 
   const handleNavClick = async (item) => {
-    setOpen(false);
     if (item.route) {
       if (location.pathname !== item.route) {
         navigate(item.route, { state: { from: location.pathname } });
@@ -38,20 +37,22 @@ export default function Navbar() {
       <nav className="relative mx-auto flex h-full max-w-7xl items-center justify-between px-6 sm:px-8 lg:px-12">
         {/* Left brand */}
         <button
+          type="button"
           onClick={() => handleNavClick({ target: "hero" })}
-          className="text-xl sm:text-2xl font-extrabold tracking-tight leading-none"
+          className="cursor-pointer text-xl sm:text-2xl font-extrabold tracking-tight leading-none"
           aria-label="Go to top"
         >
           Samantha Zane
         </button>
 
-        {/* Desktop menu (≥ lg) */}
+        {/* Menu */}
         <ul className="flex items-center justify-end gap-4 sm:gap-6">
           {items.map((it) => (
             <li key={it.label}>
               <button
+                type="button"
                 onClick={() => handleNavClick(it)}
-                className="text-sm font-medium text-gray-900 transition-colors hover:text-gray-600"
+                className="cursor-pointer text-sm font-medium text-gray-900 transition-colors hover:text-gray-600"
               >
                 {it.label}
               </button>
