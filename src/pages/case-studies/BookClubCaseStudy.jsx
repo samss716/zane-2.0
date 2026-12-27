@@ -240,7 +240,7 @@ export default function BookClubCaseStudy() {
 
           <div>
             <p className="text-4xl font-semibold text-gray-900">
-              <Counter end={5} />
+              <Counter end={80} />
             </p>
             <p className="mt-2 text-sm text-gray-500">User Engagements</p>
           </div>
