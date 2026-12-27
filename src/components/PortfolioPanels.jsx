@@ -42,17 +42,17 @@ export default function PortfolioPanels() {
           onClick={() => openRoute("/portfolio/3d-models")}
         /> 
         <Card
+          imageSrc="/media/web/letters/letters-cover.png"
+          title="Web Designs & Case Studies"
+          onClick={() => openRoute("/web-design")}
+        />
+        <Card
           imageSrc="/shaders/normal.jpeg"
           title="Shaders"
           onClick={() => {
             saveScrollPosition("/", window.scrollY);
             window.location.href = "/shaders/index.html";
           }}
-        />
-        <Card
-          imageSrc="/media/web/letters/letters-cover.png"
-          title="Web Designs & Case Studies"
-          onClick={() => openRoute("/web-design")}
         />
         <Card
           imageSrc="/media/traditional/bird.jpeg"
