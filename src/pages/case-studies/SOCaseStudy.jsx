@@ -31,6 +31,7 @@ export default function SOCaseStudy() {
           { label: "Information Architecture", href: "#ia" },
           { label: "Metrics", href: "#metrics" },
           { label: "Wireframes", href: "#wireframes" },
+          { label: "Design Tokens", href: "#design-tokens" },
           { label: "Tech Stack", href: "#tech-stack" },
         ]}
       />
@@ -173,6 +174,37 @@ export default function SOCaseStudy() {
         </div>
       </section>
 
+      {/* Design Tokens */}
+      <section
+        id="design-tokens"
+        className="mx-auto w-full max-w-7xl px-6 py-10 sm:px-8 sm:py-14 lg:px-12 lg:py-16"
+      >
+        <div className="grid grid-cols-1 items-center gap-8 lg:grid-cols-[0.85fr_1.15fr] lg:gap-12">
+          <div>
+            <p className="mb-3 font-bricolage text-sm font-semibold uppercase tracking-[0.14em] text-[#4c79e6]">
+              Design Tokens
+            </p>
+            <h2 className="font-bricolage text-2xl tracking-tight text-gray-900 sm:text-3xl">
+              UI system, palettes &amp; variants
+            </h2>
+            <p className="mt-4 text-base leading-8 text-gray-700">
+              Defined a Figma design token system covering primary and
+              secondary color palettes, interactive button states, and modular
+              card components to keep workflows consistent across the hub.
+            </p>
+          </div>
+
+          <div className="overflow-hidden rounded-2xl border border-black/[0.06] bg-white/80 p-3 shadow-sm backdrop-blur-sm sm:p-4">
+            <img
+              src="/media/web/SO/SO-design.png"
+              alt="Figma design tokens showing color palettes, button variants, and card wireframes for Solution Owners Hub"
+              loading="lazy"
+              className="h-auto w-full rounded-xl object-contain"
+            />
+          </div>
+        </div>
+      </section>
+
       {/* Tech Stack */}
       <section
         id="tech-stack"
@@ -185,8 +217,7 @@ export default function SOCaseStudy() {
           Technology Stack
         </h2>
         <p className="mt-4 max-w-3xl text-base leading-8 text-gray-700">
-          Technology stack details, frontend architecture, data integrations,
-          and implementation notes to be documented as development progresses.
+          Technology stack utilized properitary development tools and frameworks. Microsoft Azure was used for cloud infrastructure and deployment and Microsoft Visual Studio Code was used for code editing and development. 
         </p>
       </section>
     </main>
