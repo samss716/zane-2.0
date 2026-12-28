@@ -41,7 +41,7 @@ export default function PortfolioPanels() {
           }}
           onClick={() => openRoute("/portfolio/3d-models")}
         /> 
-        <Card
+         <Card
           imageSrc="/media/web/letters/letters-cover.png"
           title="Web Designs & Case Studies"
           onClick={() => openRoute("/web-design")}

@@ -9,7 +9,7 @@ export default function Navbar() {
 
   const items = [
     { label: "UI/UX Research", route: "/web-design" },
-    { label: "3D/Anims", route: "/portfolio/3d-models" },
+    { label: "3D / Anims", route: "/portfolio/3d-models" },
     { label: "Shaders", href: "/shaders/index.html" },
     { label: "Trad", route: "/traditional/portraits" },
     { label: "Info", route: "/about" },
