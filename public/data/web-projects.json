@@ -20,7 +20,11 @@
    {
     "id": "w4",
     "title": "The Press",
-    "thumb": "/media/web/figma-2.png",
+    "thumb": "/media/web/press/press-cover.png",
+    "objectFit": "contain",
+    "bgColor": "#C0D7E9",
+    "scale": 1.5,
+    "transformOrigin": "50% 47%",
     "href": "/the-press-case-study"
   }
 

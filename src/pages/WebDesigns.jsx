@@ -63,14 +63,42 @@ export default function WebDesigns() {
 }
 
 function Card({ item }) {
+  const fitClass =
+    item.objectFit === "contain" ? "object-contain" : "object-cover";
+
+  const mediaStyle = {
+    ...(item.objectPosition ? { objectPosition: item.objectPosition } : {}),
+    ...(item.scale || item.transformOrigin
+      ? {
+          transform: item.scale ? `scale(${item.scale})` : undefined,
+          transformOrigin: item.transformOrigin || "center center",
+        }
+      : {}),
+  };
+
   const inner = item.type === "video" ? (
-    <video className="w-full h-full object-cover" src={item.thumb} muted loop playsInline />
+    <video
+      className={`w-full h-full ${fitClass}`}
+      style={mediaStyle}
+      src={item.thumb}
+      muted
+      loop
+      playsInline
+    />
   ) : (
-    <img className="w-full h-full object-cover" src={item.thumb} alt={item.title} />
+    <img
+      className={`w-full h-full ${fitClass}`}
+      style={mediaStyle}
+      src={item.thumb}
+      alt={item.title}
+    />
   );
 
   const content = (
-    <div className="rounded-2xl overflow-hidden border border-black/5 shadow-sm aspect-[16/10]">
+    <div
+      className="rounded-2xl overflow-hidden border border-black/5 shadow-sm aspect-[16/10]"
+      style={item.bgColor ? { backgroundColor: item.bgColor } : undefined}
+    >
       {inner}
     </div>
   );
